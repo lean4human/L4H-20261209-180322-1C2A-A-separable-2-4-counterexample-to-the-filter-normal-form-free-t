@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261209-180322-1C2A-A-separable-2-4-counterexample-to-the-filter-normal-form-free-t",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $P_0=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$, $P_1=\\frac15\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}$, $P_2=\\frac15\\begin{pmatrix}1&-2\\\\-2&4\\end{pmatrix}$, let $E_{jj}=|j\\rangle\\langle j|$ on $\\mathbb C^4$, and for $0\\le t\\le 1/200$ put $\\rho_t=\\frac{1-t}{3}\\sum_{j=0}^2P_j\\otimes E_{jj}+\\frac t8 I_8$ on $\\mathbb C^2\\otimes\\mathbb C^4$. The correlation matrix is $C_{ij}=\\mathrm{tr}(\\rho(A_i\\otimes B_j))$ for Hilbert–Schmidt orthonormal Hermitian bases $\\{A_i\\}$, $\\{B_j\\}$ of the local matrix spaces; $C_h(C)$ is the matrix of $h\\times h$ minors (increasing index order) and $\\mathcal M_{h,p}(\\rho)=\\|C_h(C)\\|_p$ is its Schatten $p$-norm ($p=\\infty$: operator norm). Claim: for every such $t$ and every choice of bases, $\\rho_t$ is separable, is not in filter normal form (both marginals maximally mixed), is positive definite when $t>0$, satisfies $\\mathcal M_{3,\\infty}(\\rho_t)>\\frac{3}{64\\sqrt2}$, satisfies $\\mathcal M_{3,p}(\\rho_t)=\\mathcal M_{3,\\infty}(\\rho_t)$ for all $1\\le p\\le\\infty$ (so all exceed $3/(64\\sqrt2)$), and $\\mathcal M_{4,p}(\\rho_t)=0$ for all $p$.",
+          "title": "A separable 2×4 counterexample to the filter-normal-form-free third-order bound",
+          "value": "Peled, Te'eni, Carmi and Cohen proved upper bounds on correlation-minor norms of separable states in filter normal form and conjectured (Section IV, after Theorem 3, Eq. (12)) that the normal-form hypothesis can be removed. This family tests that conjecture with an explicit, robust (positive-definite) separable family.\n\nThe correlation matrix is computed explicitly and has the form $2^{-1/2}[B\\mid 0]$; the third compound has a rank-one structure, so all its Schatten norms coincide. An entry bound $|N_{uv}|\\le\\|N\\|_\\infty$ gives a lower bound on the operator norm, which reduces to the scalar inequality $512(4-t)(1-t)^2>2025$ on $[0,1/200]$. Basis invariance of the norms of compounds lets one fix convenient bases."
+        },
+        "zh": {
+          "statement": "设 $P_0=\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$，$P_1=\\frac15\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}$，$P_2=\\frac15\\begin{pmatrix}1&-2\\\\-2&4\\end{pmatrix}$，$E_{jj}=|j\\rangle\\langle j|$（作用于 $\\mathbb C^4$）。对 $0\\le t\\le 1/200$，令 $\\rho_t=\\frac{1-t}{3}\\sum_{j=0}^2P_j\\otimes E_{jj}+\\frac t8 I_8$，它是 $\\mathbb C^2\\otimes\\mathbb C^4$ 上的态。关联矩阵为 $C_{ij}=\\mathrm{tr}(\\rho(A_i\\otimes B_j))$，其中 $\\{A_i\\}$、$\\{B_j\\}$ 是局部矩阵空间的 Hilbert–Schmidt 标准正交 Hermite 基；$C_h(C)$ 是 $h$ 阶子式（按递增指标排列）构成的矩阵，$\\mathcal M_{h,p}(\\rho)=\\|C_h(C)\\|_p$ 为其 Schatten $p$-范数（$p=\\infty$ 为算子范数）。命题：对每个这样的 $t$ 及任意基的选取，$\\rho_t$ 可分，不在滤波标准形中（两个约化态并非都是最大混合态），当 $t>0$ 时正定，满足 $\\mathcal M_{3,\\infty}(\\rho_t)>\\frac{3}{64\\sqrt2}$，对所有 $1\\le p\\le\\infty$ 有 $\\mathcal M_{3,p}(\\rho_t)=\\mathcal M_{3,\\infty}(\\rho_t)$（因而都大于 $3/(64\\sqrt2)$），且对所有 $p$ 有 $\\mathcal M_{4,p}(\\rho_t)=0$。",
+          "title": "不带滤波标准形的三阶界的可分 2×4 反例",
+          "value": "Peled、Te'eni、Carmi 和 Cohen 证明了滤波标准形下可分态关联子式范数的上界，并猜想（第 IV 节，定理 3 之后，式 (12)）可以去掉标准形假设。该族给出了一个显式且稳健（正定）的可分态族来检验这一猜想。\n\n显式计算关联矩阵，其形式为 $2^{-1/2}[B\\mid 0]$；三阶复合矩阵具有秩一结构，因此所有 Schatten 范数相等。利用元素界 $|N_{uv}|\\le\\|N\\|_\\infty$ 得到算子范数的下界，进而化为 $[0,1/200]$ 上的标量不等式 $512(4-t)(1-t)^2>2025$。复合矩阵范数的基无关性允许选取方便的基。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "quote_1: bytes 5338..5526 sha256 4d022e129be0164822bbaace13c93620a507f5cc6f527ffb4dd85cd513ca845d; quote_2: bytes 8949..9154 sha256 11a5e45019d615a9804f242e64e1bbefbdb3bb82b88c1cfd0dc7c876885d8055; quote_3: bytes 5212..5289 sha256 ca904e740f9a090a6d2cf79a4c1b13a63c607b131fb54522a4e35b36b4e92de3",
+        "path": "README.md",
+        "prior_credit": "{\"authors\": [{\"affiliation\": \"ChronoAI Pte Ltd, Singapore\", \"name\": \"Haobo Ma\"}, {\"affiliation\": \"National University of Singapore; ChronoAI Pte Ltd, Singapore\", \"name\": \"Wenlin Zhang\"}], \"concept_doi\": \"10.5281/zenodo.23920609\", \"current_version\": 2, \"doi\": \"10.5281/zenodo.23920610\", \"license\": \"CC-BY-4.0\", \"source\": {\"bytes\": 116166, \"sha256\": \"dca4210c50c30bdda34fbbea75eb8f4ce57a955439810f7ad04062eaa794437e\", \"url\": \"/api/v1/collected-papers/peled-teeni-carmi-cohen-2021-correlation-minor-norm-fnf/files/source?version=2\"}, \"work\": \"peled-teeni-carmi-cohen-2021-correlation-minor-norm-fnf\"}",
+        "revision": "01a01bd4077bf403d7ab9ac3ef54f0f966b811cc",
+        "sha256": "c5dbea20be1f91a7ffb48c8a57224ad67637cfc36923d9235ee815322c561834"
+      },
+      "state": "preparing",
+      "target_digest": "7c250a6c7c0ad9139981401bfec17873fae7c3982aa797c492576e54a06e88eb"
+    }
+  }
 }
